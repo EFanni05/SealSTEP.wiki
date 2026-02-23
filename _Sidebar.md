@@ -16,4 +16,4 @@
 * [Custom alertbox](https://github.com/EFanni05/SealSTEP/wiki/Custom-Alertbox)
 
 ***
-![cute seal](https://stickershop.line-scdn.net/stickershop/v1/product/1160656/LINEStorePC/main.png?v=1)
+![cute seal](https://github.com/EFanni05/SealSTEP/blob/main/app/src/main/logo-playstore.png)
