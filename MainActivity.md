@@ -31,6 +31,7 @@
 ` private BroadcastReceiver stepReceiverPause = new BroadcastReceiver()`
 > Broadcast receiver of `StepService`, more info in `StepService.class`
 
+***
 ### Permission Function
 `private boolean GeoPerm()`
 > This check and if needed as use for `LOCATION PREMISSION`
