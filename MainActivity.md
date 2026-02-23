@@ -1,5 +1,5 @@
 This is main game Activity, most of the function of the game is located here
-
+![home screen](https://github.com/EFanni05/SealSTEP/blob/main/wiki_img/Seal1.jpg)
 ***
 ## Functions
 `private void feedSet()`
