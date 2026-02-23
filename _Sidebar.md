@@ -6,7 +6,7 @@
 
 ***
 ## Classes
-* [StepService](url)
+* [StepService](https://github.com/EFanni05/SealSTEP/wiki/StepService)
 * [Sealvar](url)
 * [WeeklyStep](url)
 * [API](url)
