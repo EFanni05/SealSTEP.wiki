@@ -1,4 +1,5 @@
-# base
+This is main game Activity, most of the function of the game is located here
+
 ***
 ## Functions
 `private void feedSet()`
@@ -32,6 +33,7 @@
 > Broadcast receiver of `StepService`, more info in `StepService.class`
 
 ***
+
 ### Permission Function
 `private boolean GeoPerm()`
 > This check and if needed as use for `LOCATION PREMISSION`
