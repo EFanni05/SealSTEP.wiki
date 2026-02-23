@@ -1,6 +1,4 @@
-This is main game activity, most of the function of the game is located here for the gameplay wise
-
-<img src="https://github.com/EFanni05/SealSTEP/blob/main/wiki_img/Seal1.jpg" alt="home screen" width="200px"/>
+**This is main game activity, most of the function of the game is located here for the gameplay wise**
 
 ***
 ## Functions
