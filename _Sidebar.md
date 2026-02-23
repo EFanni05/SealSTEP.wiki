@@ -1,6 +1,6 @@
 ## Activities
 * [MainActivity](https://github.com/EFanni05/SealSTEP/wiki/MainActivity)
-* [SettingActivity](url)
+* [SettingActivity](https://github.com/EFanni05/SealSTEP/wiki/SettingActivity)
 * [LoadActivity](url)
 * [StatActivity](url)
 
