@@ -1,5 +1,4 @@
 ## [Home](url)
-
 ***
 ## Activities
 * [MainActivity](https://github.com/EFanni05/SealSTEP/wiki/MainActivity)
