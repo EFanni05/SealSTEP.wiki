@@ -1,4 +1,4 @@
-##[Home](url)
+## [Home](url)
 
 ***
 ## Activities
