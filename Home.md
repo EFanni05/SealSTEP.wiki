@@ -3,6 +3,6 @@
 Basic info about the app
 ***
 ### Redirecting 
-links
+$\color{Red}\large{\textbf{Links}}$
 ***
 **IMG**
