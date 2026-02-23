@@ -1,18 +1,18 @@
-## $\color{Lightblue}\large{\textbf{Activities}}$
+## Activities
 * [MainActivity](https://github.com/EFanni05/SealSTEP/wiki/MainActivity)
 * [SettingActivity](https://github.com/EFanni05/SealSTEP/wiki/SettingActivity)
 * [LoadActivity](https://github.com/EFanni05/SealSTEP/wiki/LoadActivity)
 * [StatActivity](https://github.com/EFanni05/SealSTEP/wiki/StatActivity)
 
 ***
-## $\color{Lightblue}\large{\textbf{Classes}}$
+## Classes
 * [StepService](https://github.com/EFanni05/SealSTEP/wiki/StepService)
 * [Sealvar](https://github.com/EFanni05/SealSTEP/wiki/Sealvar)
 * [WeeklyStep](https://github.com/EFanni05/SealSTEP/wiki/WeeklyStep)
 * [API](https://github.com/EFanni05/SealSTEP/wiki/API)
 
 ***
-### $\color{Lightblue}\large{\textbf{Extra}}$
+### Extra
 * [Custom alertbox](https://github.com/EFanni05/SealSTEP/wiki/Custom-Alertbox)
 
 ***
