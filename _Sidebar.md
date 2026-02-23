@@ -2,7 +2,7 @@
 * [MainActivity](https://github.com/EFanni05/SealSTEP/wiki/MainActivity)
 * [SettingActivity](https://github.com/EFanni05/SealSTEP/wiki/SettingActivity)
 * [LoadActivity](https://github.com/EFanni05/SealSTEP/wiki/LoadActivity)
-* [StatActivity](url)
+* [StatActivity](https://github.com/EFanni05/SealSTEP/wiki/StatActivity)
 
 ***
 ## Classes
