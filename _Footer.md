@@ -1,1 +1,1 @@
-Made by **EFanni05** _(KUFU9G)_
+Made by **EFanni05**
