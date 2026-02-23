@@ -1,4 +1,4 @@
-## [Home](url)
+## [Home](https://github.com/EFanni05/SealSTEP/wiki)
 ***
 ## Activities
 * [MainActivity](https://github.com/EFanni05/SealSTEP/wiki/MainActivity)
